@@ -13,6 +13,7 @@ import HowItWorks from '../components/landing/HowItWorks';
 import FranchiseOpportunity from '../components/landing/FranchiseOpportunity';
 import AccountHandling from '../components/landing/AccountHandling';
 import ContactUs from '../components/landing/ContactUs';
+import AnnouncementPopup from '../components/landing/AnnouncementPopup';
 // import ForgotPassword from '../components/Auth/ForgotPassword';
 // import ResetPassword from '../components/Auth/ResetPassword';
 import { features, pricingPlans, reviews } from '../components/landing/landingData';
@@ -37,6 +38,7 @@ const LandingPage = () => {
         ? 'bg-slate-900' 
         : 'bg-gradient-to-br from-slate-50 via-white to-slate-100'
     }`}>
+      <AnnouncementPopup isDarkMode={isDarkMode} />
       <Navbar isDarkMode={isDarkMode} toggleTheme={toggleTheme} />
       <Hero isDarkMode={isDarkMode} />
       <Achievements isDarkMode={isDarkMode} />
