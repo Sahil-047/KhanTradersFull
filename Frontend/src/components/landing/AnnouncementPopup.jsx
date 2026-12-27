@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
 
-const AUTO_CLOSE_MS = 5000;
+const AUTO_CLOSE_MS = 180000; // 3 minutes
 
 const AnnouncementPopup = ({ isDarkMode }) => {
   const [isOpen, setIsOpen] = useState(true);
